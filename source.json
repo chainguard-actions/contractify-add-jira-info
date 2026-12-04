@@ -4,8 +4,13 @@
   "version": "v1.20.0",
   "commit_sha": "5d667e109a32a05a688cc1c300d08a59a5bb2e37",
   "url": "https://github.com/contractify/add-jira-info",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/contractify/add-jira-info/v1.20.0/sha256-9a1fe9fef395a8da6241bc6c34678141af9d456624d840ef6455b71a7aeb9422.tar.gz",
+    "sha256": "9a1fe9fef395a8da6241bc6c34678141af9d456624d840ef6455b71a7aeb9422",
+    "size_bytes": 301729
+  }
 }
